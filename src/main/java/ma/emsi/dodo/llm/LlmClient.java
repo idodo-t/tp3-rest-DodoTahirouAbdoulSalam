@@ -34,8 +34,8 @@ public class LlmClient implements Serializable {
                 .build();
     }
 
-    /** Envoie le nom du lieu au LLM et retourne sa réponse (document JSON). */
-    public String infosTouristiques(String lieu) {
-        return guideTouristique.infosTouristiques(lieu);
+    /** Envoie le lieu et le nombre d'endroits voulus au LLM et retourne sa réponse (document JSON). */
+    public String infosTouristiques(String lieu, int nb) {
+        return guideTouristique.infosTouristiques(lieu, nb);
     }
 }
